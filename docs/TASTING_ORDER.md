@@ -2,7 +2,7 @@
 
 ## Five minutes
 
-Begin in the [Writing Room](../exhibits/08-writings/README.md): open a complete essay and see the editorial evidence boundary.
+Begin in the [Writing Room](../exhibits/08-writings/README.md): choose from seven complete works and see the editorial evidence boundaries.
 
 Try [The Catch](../exhibits/07-the-catch/index.html), then see [how its current prototype differs from the richer original](../exhibits/07-the-catch/EDITORIAL_FIDELITY.md). Ask whether each new statement is an independently checkable referent or just an echo.
 
@@ -21,7 +21,7 @@ Try [The Catch](../exhibits/07-the-catch/index.html), then see [how its current 
 2. Compare the informal KMS paper with its formal theorem atlas.
 3. Read the complete Jacobi manuscript alongside its producer, checker and finite-array padding caveat.
 4. Explore the **complete** [Paper B R0007R3 original reading room](../exhibits/05-paper-b/OPEN_ME_READING_ROOM_HERE.html), including K1 and the two oral histories.
-5. Read [Paper B Birth](../exhibits/08-writings/PAPER_B_BIRTH.md) alongside the existing Paper B documentary.
+5. Read [Paper B Birth](../exhibits/08-writings/PAPER_B_BIRTH.md) alongside the existing Paper B documentary, then [The Sine in the Costume](../exhibits/08-writings/THE_SINE_IN_THE_COSTUME.md) alongside its [mathematical correction](../exhibits/08-writings/SINE_MATHEMATICAL_EDITORIAL_NOTICE.md).
 6. Try the full [SHIU](../exhibits/06-shiu/README.md) with its own pinned toolchain.
 
 ## A question to take away

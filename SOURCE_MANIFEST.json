@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "edition_status": "PUBLIC_R0002_WRITING_ROOM",
+  "edition_status": "PUBLIC_R0003_COMPLETE_WRITING_ROOM",
   "entries": [
     {
       "path": "exhibits/01-weil/.github/workflows/lean.yml",
@@ -3013,14 +3013,44 @@
       "size_bytes": 17799
     },
     {
+      "path": "exhibits/08-writings/I_DO_NOT_HAVE_A_FAN.md",
+      "sha256": "28ffacf602fb6e94fbebf525d0f16664a3e613fc27d451640b22a4eefb0ec929",
+      "size_bytes": 37967
+    },
+    {
+      "path": "exhibits/08-writings/OXBOW_AN_ORAL_HISTORY.md",
+      "sha256": "899fd937ba56c388307e49932e4f6eed20e87aeb4e3a873ee7d2691088aa58db",
+      "size_bytes": 102982
+    },
+    {
       "path": "exhibits/08-writings/PAPER_B_BIRTH.md",
       "sha256": "36186594f43f31fc7643dae8d88bf8e998f77f94af2921db558550de02bac1a5",
       "size_bytes": 12916
     },
     {
       "path": "exhibits/08-writings/README.md",
-      "sha256": "64d61eef9a675327f72869a363b8c71e78e53be4684183290eebebbf4101c3e2",
-      "size_bytes": 3596
+      "sha256": "ba2819eb488767b3fd59e6175125840d3580b7d792bbffbdac518b9494fce146",
+      "size_bytes": 4446
+    },
+    {
+      "path": "exhibits/08-writings/SELF_AUDIT_S1.md",
+      "sha256": "c1751014f91cefd16b1734c70a848396f3bbd81065a337e2fe83b3059e471267",
+      "size_bytes": 17406
+    },
+    {
+      "path": "exhibits/08-writings/SELF_PEEL.html",
+      "sha256": "3dbb257f730e4e4cc39428d09067069514b0e072f93c05d5a955c46ff859eb6c",
+      "size_bytes": 372991
+    },
+    {
+      "path": "exhibits/08-writings/SINE_MATHEMATICAL_EDITORIAL_NOTICE.md",
+      "sha256": "928dbc7e4f6c1805b514a542484cac57975caaceb8b927fd5e82143869adb37c",
+      "size_bytes": 2313
+    },
+    {
+      "path": "exhibits/08-writings/THE_SINE_IN_THE_COSTUME.md",
+      "sha256": "6ed2df50c939eeec6abfd2e4a54f61f4f16157bca3212819347d6d0a061ccc5b",
+      "size_bytes": 30050
     }
   ],
   "courses": [
@@ -3084,10 +3114,10 @@
       "course": "08-writings",
       "origin": "source-preserved curated literary edition",
       "source_snapshot": "b45a0a1d674089a0cb4dca6e3b9ceba2770c83af",
-      "scope": "two full original works, two already public documentary links, private manuscripts excluded",
-      "files": 3,
-      "total_bytes": 34311
+      "scope": "seven full-length public literary editions; marked limited privacy edits and mathematical erratum",
+      "files": 9,
+      "total_bytes": 598870
     }
   ],
-  "note": "SHA-256 binds included file bytes; it does not authenticate the release owner or certify mathematical correctness."
+  "note": "SHA-256 binds included bytes; it does not authenticate mathematics or imply a blanket intellectual-property license."
 }

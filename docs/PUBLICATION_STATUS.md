@@ -1,6 +1,6 @@
 # Known limits and evidence — public sampler R0001
 
-**First public edition: 20 November 2026; writing-room expansion: 28 November 2026.** This is a curated introduction to ongoing mathematics, reproducible source, and bounded AI safety research, **not** a peer-reviewed journal issue, formal software-security certification, or claim that all future work is complete.
+**First public edition: 20 November 2026; complete writing-room expansion R0003: 28 November 2026.** This is a curated introduction to ongoing mathematics, reproducible source, and bounded AI safety research, **not** a peer-reviewed journal issue, formal software-security certification, or claim that all future work is complete.
 
 | Course | What is available in this edition | What is not established |
 | --- | --- | --- |
@@ -11,7 +11,7 @@
 | **Paper B** | **The entire owner-supplied R0007R3 reader: 172 original files**, including K1, mathematical and literary readers, the technique atlas, and the exact sealed Lean source. The original checksum inventory is preserved. | Independent K1-specific replay, external mathematical peer review, DOI or journal publication. The K1 predecessor `DorseySecondLayer2026` bibliography entry remains **provisional** because its exact title/identifier were not in the supplied source. An archived rights/status note predates current author approval of the oral histories; it is historical, not a fresh veto. Embedded third-party software retains its own licensing requirements. |
 | **SHIU** | Complete source frozen from the already public Palomar release with restricted quarter-scale and derived results. | The full historic Shiu parameter range or automatic reproduction under this multi-toolkit sampler's environment. |
 | **The Catch** | Self-contained **five-case original synthetic** local HTML exercise with transparent scoring, no accounts or requests. | Full fidelity to the much richer private 19-case evaluation; validated psychometrics, anonymous holdout status, independent human UX testing or claims about intelligence. Public case keys are deliberately visible. |
-| **Writing Room** | Two entire source-preserved historical literary originals: *Eight Minutes Inside Sufficient* and *Paper B Birth*. Two existing Paper B documentaries are cross-linked rather than duplicated. | Independent replay of the historical telemetry and every literary quote; privacy or mathematical release clearance for the five other privately staged original manuscripts. |
+| **Writing Room** | Seven full-length literary public editions: Fan, Sine, SELF AUDIT, SELF PEEL, Eight Minutes, Paper B Birth and Oxbow, with three disclosed narrow privacy edits, a separate Sine mathematical correction notice, embedded SELF PEEL images, and links to two existing Paper B documentaries. | A mathematical certification of the Sine's conditioning assertions, fresh replay of all reported numerical claims, independent consent for a withheld interview account, or independent human eyewitness status for AI-role testimony. |
 
 ## General epistemic conditions
 

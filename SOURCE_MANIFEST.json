@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "edition_status": "PRIVATE_RESTORED_COMPLETE_PAPERB",
+  "edition_status": "PUBLIC_R0002_WRITING_ROOM",
   "entries": [
     {
       "path": "exhibits/01-weil/.github/workflows/lean.yml",
@@ -3006,6 +3006,21 @@
       "path": "exhibits/07-the-catch/index.html",
       "sha256": "58fae7bc6d22d8f85b4e9f4dfb9c236d00183607f4c4d0229933b14f689d78d0",
       "size_bytes": 11872
+    },
+    {
+      "path": "exhibits/08-writings/EIGHT_MINUTES_INSIDE_SUFFICIENT.md",
+      "sha256": "68de2d485ca83143c4ada21ddeacc1a088ed0c2a5c81dda2a569e271e27f6ea9",
+      "size_bytes": 17799
+    },
+    {
+      "path": "exhibits/08-writings/PAPER_B_BIRTH.md",
+      "sha256": "36186594f43f31fc7643dae8d88bf8e998f77f94af2921db558550de02bac1a5",
+      "size_bytes": 12916
+    },
+    {
+      "path": "exhibits/08-writings/README.md",
+      "sha256": "64d61eef9a675327f72869a363b8c71e78e53be4684183290eebebbf4101c3e2",
+      "size_bytes": 3596
     }
   ],
   "courses": [
@@ -3064,6 +3079,14 @@
       "scope": "five original retired public items",
       "files": 3,
       "total_bytes": 15748
+    },
+    {
+      "course": "08-writings",
+      "origin": "source-preserved curated literary edition",
+      "source_snapshot": "b45a0a1d674089a0cb4dca6e3b9ceba2770c83af",
+      "scope": "two full original works, two already public documentary links, private manuscripts excluded",
+      "files": 3,
+      "total_bytes": 34311
     }
   ],
   "note": "SHA-256 binds included file bytes; it does not authenticate the release owner or certify mathematical correctness."

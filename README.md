@@ -2,7 +2,7 @@
 
 **Raccoon Labs** · a collection of mathematical proofs, readable research, and exercises in epistemic security.
 
-> **Public research sampler · R0001 (November 20, 2026).** Seven source-bearing courses, each with different evidence grades. This is not a blanket certification of the mathematics, software security, publication rights of third parties, or completeness of future research. See [Known limits and evidence](docs/PUBLICATION_STATUS.md) and [Rights and attribution](docs/RIGHTS_AND_ATTRIBUTION.md).
+> **Public research sampler · R0002 (November 28, 2026).** Seven source-bearing research courses and a literary companion, each with different evidence grades. This is not a blanket certification of the mathematics, software security, publication rights of third parties, or completeness of future research. See [Known limits and evidence](docs/PUBLICATION_STATUS.md) and [Rights and attribution](docs/RIGHTS_AND_ATTRIBUTION.md).
 
 ## Before the proof, a question
 
@@ -12,7 +12,7 @@ Imagine a model announces a theorem. Or suggests a program. Or discovers a remar
 
 The more quickly machines can produce plausible discoveries, the more valuable a quieter craft becomes: **knowing exactly what has been shown, how to check it, and what remains unknown.**
 
-This tasting menu is an invitation into that craft. Seven courses, seven different ways to ask for evidence. Here are rigorous number theory, interactive readers, a real executable Lean producer and checker, and an exercise in judging AI answers. There is also a sketch of how mathematical evidence, provenance, and permission might fit together in research software.
+This tasting menu is an invitation into that craft. Seven research courses and a new writing room offer several different ways to ask for evidence. Here are rigorous number theory, interactive readers, a real executable Lean producer and checker, and an exercise in judging AI answers. There is also a sketch of how mathematical evidence, provenance, and permission might fit together in research software.
 
 Some things are proved in Lean under exact hypotheses. Some are reproducible artifacts or transparent exercises. Others are architectural ideas or research ambitions. **Those are not interchangeable.** We will tell you which is which and give you the source.
 
@@ -31,6 +31,7 @@ You don't need to know Lean to begin. Curiosity is sufficient. Precision is wait
 | 05 · **Paper B: complete reader** | [Original full reading room](exhibits/05-paper-b/OPEN_ME_READING_ROOM_HERE.html) · [edition note](exhibits/05-paper-b/README.md) | **All 172 owner-supplied R0007R3 files**: Paper B, K1, full atlas, source, and both reviewed oral-history works |
 | 06 · SHIU | [README](exhibits/06-shiu/README.md) | Complete source tree of the publicly released, Palomar-registered Lean formalization |
 | 07 · The Catch | [Try the synthetic five-case prototype](exhibits/07-the-catch/index.html) · [fidelity review](exhibits/07-the-catch/EDITORIAL_FIDELITY.md) · [README](exhibits/07-the-catch/README.md) | A local judgment game: tell clean answers from flawed ones, preserve partial truth, ask for referents instead of echoes |
+| 08 · **The Writing Room** | [Read the complete works](exhibits/08-writings/README.md) | Two full source-preserved original literary pieces, plus links to two already-public Paper B documentaries; withheld pieces are explicitly identified rather than leaked |
 
 **Everything described as included above resides within this repository.** Provenance links complement the files; they are not used as substitutes for them.
 
@@ -59,7 +60,7 @@ Cryptography binds bytes to a pinned identity **when the expected digest is itse
 - [Source versions and assembly ledger](docs/SOURCE_ASSEMBLY.md)
 - [Release and privacy gates](docs/RELEASE_GATES.md)
 
-Each original mathematical project has its **own** Lean and Mathlib version; there is intentionally no aggregate Lake build. If you want to check a specific theorem, enter that course and follow its pinned build instructions.
+Each mathematical project has its **own** Lean and Mathlib version; there is intentionally no aggregate Lake build. If you want to check a specific theorem, enter that course and follow its pinned build instructions.
 
 ## Intellectual honesty
 
@@ -69,4 +70,4 @@ All of those boundaries matter. The point of this menu is to make them visible, 
 
 ### Provenance and rights
 
-Each exhibit retains its original authorship and rights; this repository does not apply one blanket license to seven different objects. The **WEIL, KMS and SHIU source files are frozen copies of already public releases**. Jacobi is fully staged as a flagship executable Lean project and manuscript. **Paper B includes the complete original R0007R3 edition**, including both reviewed oral histories. K1 retains one clearly identified provisional predecessor bibliography entry; different software and scholarly rights are explained in the [rights note](docs/RIGHTS_AND_ATTRIBUTION.md). The new Catch demo is synthetic and retired for blind benchmarking; the original private 19-item bank is not in this release. No VAALER material is included. Source-specific licenses and copyright notices govern each course; no blanket repository license is asserted.
+Each exhibit, including the Writing Room, retains its original authorship and rights; this repository does not apply one blanket license to seven different objects. The **WEIL, KMS and SHIU source files are frozen copies of already public releases**. Jacobi is fully staged as a flagship executable Lean project and manuscript. **Paper B includes the complete original R0007R3 edition**, including both reviewed oral histories. K1 retains one clearly identified provisional predecessor bibliography entry; different software and scholarly rights are explained in the [rights note](docs/RIGHTS_AND_ATTRIBUTION.md). The new writing companion contains two public full-length originals with a separate editorial note; other unpublished manuscripts remain under review. The Catch demo is synthetic and retired for blind benchmarking; the original private 19-item bank is not in this release. No VAALER material is included. Source-specific licenses and copyright notices govern each course; no blanket repository license is asserted.
